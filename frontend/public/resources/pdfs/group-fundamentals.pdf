@@ -1,0 +1,80 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4432 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Group Theory Fundamentals) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (A first reference for finite groups and their operations) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 696 Td (Introduction) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 677 Td (A group packages a collection of symmetries or number operations into one algebraic structure.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 663 Td (The same four rules apply whether the elements are numbers, permutations, or geometric) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 649 Td (motions.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 635 Td (Important definitions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 616 Td (A group is a set G with a binary operation that is closed and associative, has an identity) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 602 Td (element e, and gives every element a two-sided inverse.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 588 Td (A binary operation on G is a rule that combines each ordered pair of elements of G and returns) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 574 Td (an element of G.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 560 Td (A subgroup is a subset that is itself a group under the same operation. The order of a finite) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 546 Td (group is its number of elements.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 532 Td (Notation and formulas) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 513 Td (Closure: a,b in G implies ab in G. Associativity: \(ab\)c = a\(bc\).) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 499 Td (Identity: ea = ae = a for every a in G. Inverse: aa^-1 = a^-1a = e.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 485 Td (The operation need not be commutative. If ab = ba for every pair, the group is abelian.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 471 Td (Important properties) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 452 Td (The identity is unique, and each element has a unique inverse.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 438 Td (Cancellation holds: if ax = ay then x = y; if xa = ya then x = y.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 424 Td (The inverse of a product reverses the order: \(ab\)^-1 = b^-1a^-1.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 410 Td (Worked example: integers modulo 6) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 391 Td (Use addition modulo 6 on Z_6 = {0,1,2,3,4,5}.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 377 Td (Step 1: sums remain in Z_6 after reduction, so the operation is closed.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 363 Td (Step 2: ordinary addition is associative, and 0 is the identity.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 349 Td (Step 3: the inverse of 4 is 2 because 4 + 2 = 6, which is 0 modulo 6.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 335 Td (Therefore \(Z_6,+\) is a group. It is abelian because addition commutes.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 321 Td (Common mistakes) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 302 Td (Commutativity is not one of the group axioms; many groups are non-abelian.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 288 Td (An inverse depends on the operation. In additive notation the inverse of a is -a.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 274 Td (Closure alone does not establish associativity, identity, or inverses.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 260 Td (Quick revision) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 241 Td (Check closure, associativity, a two-sided identity, and a two-sided inverse for each element.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 227 Td (Then check whether ab = ba if you need to decide whether the group is abelian.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 213 Td (Practice questions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 194 Td (1. In Z_8 under addition, what is the inverse of 3? Answer: 5.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 180 Td (2. Is the set of nonzero integers a group under multiplication? Answer: No; 2 has no integer) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 166 Td (multiplicative inverse.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 152 Td (3. Is every abelian group a group? Answer: Yes; abelian groups satisfy all group axioms plus) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 138 Td (commutativity.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4939
+%%EOF

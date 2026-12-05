@@ -1,0 +1,100 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4574 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Abelian Groups) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Commutativity, direct products, and finite classification) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 696 Td (Introduction) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 677 Td (An abelian group is a group whose operation commutes. Finite abelian groups can be built from) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 663 Td (cyclic groups, giving a systematic way to compare their structure.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 649 Td (Important definitions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 630 Td (A group G is abelian when ab = ba for every a,b in G.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 616 Td (The direct product G x H consists of pairs \(g,h\) with coordinatewise operation.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 602 Td (An isomorphism is a bijection that preserves the operation; isomorphic groups have the same) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 588 Td (algebraic structure.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 574 Td (Notation and formulas) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 555 Td (\(g1,h1\)\(g2,h2\) = \(g1g2,h1h2\). The identity is \(e_G,e_H\).) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 541 Td (|G x H| = |G||H| and ord\(\(g,h\)\) = lcm\(ord\(g\),ord\(h\)\).) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 527 Td (In additive notation, the inverse of \(a,b\) is \(-a,-b\).) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 513 Td (Important properties and theorems) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 494 Td (The direct product of abelian groups is abelian.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 480 Td (The Fundamental Theorem of Finite Abelian Groups: every finite abelian group is a product of) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 466 Td (cyclic groups of prime-power order; the prime-power factors are unique up to reordering.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 452 Td (Equivalently, every finite abelian group has a unique invariant-factor decomposition with each) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 438 Td (factor dividing the next.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 424 Td (An isomorphism preserves element orders, which can distinguish groups of the same size.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 410 Td (Worked example: an element order in a product) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 391 Td (Consider \(2,1\) in Z_4 x Z_6 under addition.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 377 Td (Step 1: ord\(2 in Z_4\) = 4/gcd\(2,4\) = 2.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 363 Td (Step 2: ord\(1 in Z_6\) = 6.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 349 Td (Step 3: the pair returns to \(0,0\) after lcm\(2,6\) = 6 operations.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 335 Td (Therefore ord\(\(2,1\)\) = 6.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 321 Td (Worked example: distinguish two groups) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 302 Td (Compare Z_4 and Z_2 x Z_2. Both have four elements.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 288 Td (Z_4 has an element of order 4; every nonidentity element of Z_2 x Z_2 has order 2.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 274 Td (Because isomorphisms preserve element orders, these groups are not isomorphic.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 260 Td (Common mistakes) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 241 Td (Equal group size does not imply isomorphism.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 227 Td (The order of a pair is the least common multiple, not the product in general.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 213 Td (The classification statement requires finite abelian groups; it does not classify arbitrary) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 199 Td (non-abelian groups.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 185 Td (Quick revision) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 166 Td (Check commutativity for every pair to establish that a group is abelian.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 152 Td (For product groups, multiply sizes and take the lcm of coordinate orders.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 138 Td (Use element orders and the cyclic-factor decomposition to compare finite abelian groups.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 124 Td (Practice questions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 105 Td (1. Find ord\(\(1,2\)\) in Z_4 x Z_6. Answer: lcm\(4,3\) = 12.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 633 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Abelian Groups) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Commutativity, direct products, and finite classification) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 696 Td (2. Is Z_3 x Z_5 cyclic? Answer: Yes; \(1,1\) has order lcm\(3,5\)=15.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 682 Td (3. Can Z_4 be isomorphic to Z_2 x Z_2? Answer: No; their element orders differ.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005087 00000 n 
+0000005223 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5906
+%%EOF

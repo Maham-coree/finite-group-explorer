@@ -1,0 +1,80 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4121 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Dihedral Groups) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Rotations and reflections of a regular polygon) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 696 Td (Introduction) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 677 Td (The symmetries of a regular polygon form a finite group. Rotations preserve orientation;) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 663 Td (reflections reverse it.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 649 Td (Important definitions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 630 Td (D_n is the symmetry group of a regular n-gon for n >= 3, using the convention that |D_n| = 2n.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 616 Td (Let r be a rotation by one step and s a chosen reflection.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 602 Td (The elements are the n rotations r^k and n reflections sr^k, for k from 0 to n-1.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 588 Td (Notation and formulas) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 569 Td (r^n = 1, s^2 = 1, and srs = r^-1.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 555 Td (Equivalently, sr = r^-1s. These relations reduce every element to r^k or sr^k.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 541 Td (ord\(r^k\) = n/gcd\(n,k\); every reflection has order 2.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 527 Td (Important properties and theorems) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 508 Td (D_n has 2n elements: n rotations and n reflections.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 494 Td (Rotations form a cyclic subgroup of order n.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 480 Td (For n >= 3, D_n is non-abelian: a reflection reverses a nontrivial rotation.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 466 Td (Every reflection is its own inverse.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 452 Td (Worked example: rotations in D_6) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 433 Td (Let r rotate a regular hexagon by one vertex.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 419 Td (Step 1: ord\(r^2\) = 6/gcd\(6,2\) = 3.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 405 Td (Step 2: its powers are 1, r^2, r^4; the next is r^6 = 1.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 391 Td (Thus r^2 generates a subgroup of three rotations.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 377 Td (Worked example: reflection relation) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 358 Td (The relation srs = r^-1 says that reflecting, rotating once, then reflecting is the same as) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 344 Td (rotating in the opposite direction.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 330 Td (Step 1: s^2 = 1, so s^-1 = s.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 316 Td (Step 2: multiply srs = r^-1 on the right by s to obtain sr = r^-1s.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 302 Td (This relation explains why reflections do not generally commute with rotations.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 288 Td (Common mistakes) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 269 Td (Under this convention D_n has order 2n, not n.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 255 Td (A reflection is not a rotation; each reflection has order 2.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 241 Td (Do not commute s and r freely; use srs = r^-1.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 227 Td (Quick revision) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 208 Td (Remember the defining relations r^n = 1, s^2 = 1, and srs = r^-1.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 194 Td (There are n rotations and n reflections; rotations have order n/gcd\(n,k\).) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 180 Td (Practice questions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 161 Td (1. Find ord\(r^3\) in D_8. Answer: 8/gcd\(8,3\) = 8.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 147 Td (2. How many elements are in D_5? Answer: 10.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 133 Td (3. What is the order of any reflection? Answer: 2.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4628
+%%EOF

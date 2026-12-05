@@ -1,0 +1,99 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4814 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Cayley Tables and Group Properties) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Read finite group operations from a complete table) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 696 Td (Introduction) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 677 Td (A Cayley table records every product in a finite group. It makes the operation visible and) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 663 Td (helps locate identity elements and inverses.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 649 Td (Important definitions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 630 Td (For an ordered finite set G, the entry in row a and column b is the product ab.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 616 Td (A Latin square is a table in which every symbol occurs exactly once in each row and column;) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 602 Td (group tables have this property.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 588 Td (A table is symmetric across its main diagonal exactly when the operation is commutative.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 574 Td (Notation and formulas) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 555 Td (The identity row and column reproduce the element labels: ea = ae = a.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 541 Td (The inverse a^-1 appears where the product with a equals e, in both orders.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 527 Td (For an additive group, replace the identity e with 0 and products with sums.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 513 Td (Important properties and theorems) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 494 Td (Closure is visible when every table entry belongs to the listed set.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 480 Td (In a finite group, every row and column contains each group element exactly once.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 466 Td (A symmetric table describes an abelian group.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 452 Td (A table can show closure, identity, and inverses, but associativity must still be established.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 438 Td (Worked example: addition in Z_3) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 419 Td (The elements are 0, 1, and 2; add labels modulo 3.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 405 Td (Row 0 is 0, 1, 2, so 0 is the identity.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 391 Td (In row 1, column 2 gives 0; in row 2, column 1 also gives 0.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 377 Td (Therefore the inverse of 1 is 2. The table is symmetric because addition is commutative.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 363 Td (Worked example: locate an inverse) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 344 Td (Suppose a row is labelled a and the identity column is labelled e.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 330 Td (Find the entry e in row a; the corresponding column label is a right inverse.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 316 Td (For a group, that element is also the left inverse, so the entry in row a^-1 and column a is) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 302 Td (e.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 288 Td (For a = 1 in Z_3, the entry 0 occurs in column 2, so 1^-1 = 2.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 274 Td (Common mistakes) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 255 Td (The entry at row a and column b is ab in that order; non-abelian tables need not be symmetric.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 241 Td (A Latin-square pattern by itself does not prove associativity or the existence of an identity.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 227 Td (Find an inverse where the product equals the identity, not where row and column labels match.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 213 Td (Quick revision) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 194 Td (Read the operation convention and element order before interpreting a table.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 180 Td (Find identity from its row and column; find inverses at entries equal to the identity.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 166 Td (Use symmetry to test commutativity, then verify associativity separately.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 152 Td (Practice questions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 133 Td (1. In Z_5 under addition, what is the inverse of 3? Answer: 2.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 119 Td (2. What does a symmetric group table indicate? Answer: The operation is commutative.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 105 Td (3. Does a table with an identity and inverses automatically define a group? Answer: No;) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 479 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Cayley Tables and Group Properties) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Read finite group operations from a complete table) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 696 Td (associativity is also required.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005327 00000 n 
+0000005463 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5992
+%%EOF

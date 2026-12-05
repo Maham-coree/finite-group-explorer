@@ -1,19 +1,19 @@
 import { useEffect, useMemo, useState } from "react";
-import { NavLink, Route, Routes, useNavigate } from "react-router-dom";
-import {
-  Atom, Calculator, ChevronRight, CircleDot, Grid3X3, Hexagon,
-  LayoutDashboard, Network, RefreshCw, Shuffle, Sigma,
-  Presentation,
-} from "lucide-react";
-import katex from "katex";
+import { Route, Routes } from "react-router-dom";
+import { RefreshCw } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { api } from "./services/api";
 import RealLifeProblemPage from "./pages/RealLifeProblemPage";
-
-function MathText({ children }: { children: string }) {
-  const html = katex.renderToString(children, { throwOnError: false, displayMode: false });
-  return <span dangerouslySetInnerHTML={{ __html: html }} />;
-}
+import AboutPage from "./pages/AboutPage";
+import LandingPage from "./pages/LandingPage";
+import LearnHomePage from "./pages/LearnHomePage";
+import LearningModulePage from "./pages/LearningModulePage";
+import PracticePage from "./pages/PracticePage";
+import TutorPage from "./pages/TutorPage";
+import ResourceCenterPage from "./pages/ResourceCenterPage";
+import VideoLibraryPage from "./pages/VideoLibraryPage";
+import SiteShell from "./components/SiteShell";
+import MathText from "./components/MathText";
 
 function PageHeader({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
   return (
@@ -50,52 +50,6 @@ function MappingView({ mapping }: { mapping: Record<string, number> }) {
     <div className="mapping-row">
       {Object.entries(mapping).map(([from, to]) => <span key={from}>{from}<b>→</b>{to}</span>)}
     </div>
-  );
-}
-
-function Overview() {
-  const navigate = useNavigate();
-  const modules = [
-    { path: "/cyclic", icon: CircleDot, title: "Cyclic groups", sub: "Zₙ", text: "Orders, generators, inverses, and modular traversal.", accent: "violet" },
-    { path: "/abelian", icon: Grid3X3, title: "Finite abelian", sub: "Direct products", text: "Classification, invariant factors, and isomorphism.", accent: "cyan" },
-    { path: "/permutations", icon: Shuffle, title: "Permutation groups", sub: "Sₙ & Aₙ", text: "Cycles, parity, composition, and permutation orders.", accent: "blue" },
-    { path: "/dihedral", icon: Hexagon, title: "Dihedral groups", sub: "Dₙ", text: "Polygon symmetries, rotations, reflections, and center.", accent: "pink" },
-    { path: "/cayley", icon: Calculator, title: "Cayley analyzer", sub: "Tables", text: "Operation tables, closure, identity, and properties.", accent: "green" },
-    { path: "/real-life-problem", icon: Presentation, title: "Real-life permutations", sub: "Applications", text: "Assign presentation roles and explore all ordered arrangements.", accent: "cyan" },
-  ];
-  return (
-    <main>
-      <section className="hero">
-        <div>
-          <div className="eyebrow">Algebra II · Interactive laboratory</div>
-          <h1>Finite Group<br /><span>Explorer</span></h1>
-          <p>A verified computational workspace for exploring cyclic structures, abelian classifications, permutations, and polygon symmetries.</p>
-          <button className="primary" onClick={() => navigate("/cyclic")}>Start exploring <ChevronRight size={17} /></button>
-        </div>
-        <div className="orbit" aria-label="Finite group visualization">
-          <div className="orbit-ring ring-one" />
-          <div className="orbit-ring ring-two" />
-          {[0, 60, 120, 180, 240, 300].map((deg) => (
-            <span key={deg} className="orbit-node" style={{ transform: `rotate(${deg}deg) translateX(118px) rotate(${-deg}deg)` }} />
-          ))}
-          <Atom size={62} />
-        </div>
-      </section>
-      <section>
-        <div className="section-heading"><div><div className="eyebrow">Exploration modules</div><h2>Choose a mathematical workspace</h2></div></div>
-        <div className="module-grid">
-          {modules.map(({ path, icon: Icon, title, sub, text, accent }) => (
-            <button className={`module-card ${accent}`} key={path} onClick={() => navigate(path)}>
-              <div className="module-icon"><Icon /></div>
-              <span className="module-sub">{sub}</span>
-              <h3>{title}</h3>
-              <p>{text}</p>
-              <span className="open-link">Open module <ChevronRight size={15} /></span>
-            </button>
-          ))}
-        </div>
-      </section>
-    </main>
   );
 }
 
@@ -519,34 +473,25 @@ function CayleyPage() {
 }
 
 export default function App() {
-  const nav = [
-    { path: "/", icon: LayoutDashboard, label: "Overview" },
-    { path: "/cyclic", icon: CircleDot, label: "Cyclic" },
-    { path: "/abelian", icon: Grid3X3, label: "Abelian" },
-    { path: "/permutations", icon: Shuffle, label: "Permutations" },
-    { path: "/dihedral", icon: Hexagon, label: "Dihedral" },
-    { path: "/cayley", icon: Calculator, label: "Cayley Table" },
-    { path: "/real-life-problem", icon: Presentation, label: "Real-life" },
-  ];
   return (
-    <div className="app-shell">
-      <aside>
-        <div className="brand"><div className="brand-mark"><Sigma /></div><div><strong>Group Lab</strong><span>Finite structures</span></div></div>
-        <nav>{nav.map(({ path, icon: Icon, label }) => <NavLink key={path} to={path} end={path === "/"}><Icon size={18} /><span>{label}</span></NavLink>)}</nav>
-        <div className="side-status"><span className="status-dot" /> Backend ready</div>
-      </aside>
-      <div className="content">
-        <div className="topbar"><div>Finite Group Explorer</div><Network size={17} /><span>API service</span></div>
-        <Routes>
-          <Route path="/" element={<Overview />} />
+    <SiteShell>
+      <Routes>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/learn" element={<LearnHomePage />} />
+          <Route path="/learn/:slug" element={<LearningModulePage />} />
+          <Route path="/practice" element={<PracticePage />} />
+          <Route path="/tutor" element={<TutorPage />} />
+          <Route path="/resources" element={<ResourceCenterPage />} />
+          <Route path="/videos" element={<VideoLibraryPage />} />
           <Route path="/cyclic" element={<CyclicPage />} />
           <Route path="/abelian" element={<AbelianPage />} />
           <Route path="/permutations" element={<PermutationPage />} />
           <Route path="/dihedral" element={<DihedralPage />} />
           <Route path="/cayley" element={<CayleyPage />} />
           <Route path="/real-life-problem" element={<RealLifeProblemPage />} />
-        </Routes>
-      </div>
-    </div>
+        <Route path="*" element={<LandingPage />} />
+      </Routes>
+    </SiteShell>
   );
 }

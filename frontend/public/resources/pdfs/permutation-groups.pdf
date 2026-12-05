@@ -1,0 +1,99 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4505 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Permutation Groups) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Composition, cycle notation, element order, and parity) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 696 Td (Introduction) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 677 Td (Permutations describe rearrangements of a finite set. Composition turns all permutations of n) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 663 Td (objects into the symmetric group S_n.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 649 Td (Important definitions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 630 Td (A permutation is a bijection from a set to itself. S_n is the group of all permutations of) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 616 Td ({1,...,n}.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 602 Td (Cycle notation records cyclic movement; disjoint cycles act on separate elements.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 588 Td (A transposition swaps exactly two elements. A permutation is even or odd according to its) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 574 Td (parity as a product of transpositions.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 560 Td (Notation and formulas) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 541 Td (\(sigma o tau\)\(x\) = sigma\(tau\(x\)\); apply tau first.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 527 Td (\(sigma o tau\)^-1 = tau^-1 o sigma^-1.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 513 Td (For disjoint cycles, ord\(sigma\) is the least common multiple of the cycle lengths.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 499 Td (A k-cycle is a product of k-1 transpositions, so its sign is \(-1\)^\(k-1\).) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 485 Td (Important properties and theorems) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 466 Td (|S_n| = n!, and the alternating group A_n consists of the even permutations.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 452 Td (Disjoint cycles commute, so their orders combine by least common multiple.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 438 Td (Parity is well-defined: a permutation cannot be both even and odd.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 424 Td (Worked example: compose permutations) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 405 Td (Let sigma = \(1 2 3\) and tau = \(1 2\). Find sigma o tau.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 391 Td (Step 1: apply tau first, then sigma.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 377 Td (Step 2: 1 maps to 2 under tau, then to 3 under sigma.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 363 Td (Step 3: 3 maps to 3 under tau, then to 1 under sigma; 2 maps to 1 then 2.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 349 Td (The result is \(1 3\), with 2 fixed.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 335 Td (Worked example: order and parity) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 316 Td (Let sigma = \(1 2 3\)\(4 5\), with disjoint cycles.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 302 Td (Its order is lcm\(3,2\) = 6.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 288 Td (The 3-cycle is two transpositions and the 2-cycle is one, for three total.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 274 Td (Three is odd, so sigma is an odd permutation.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 260 Td (Common mistakes) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 241 Td (For sigma o tau, apply tau first; composition order is easy to reverse.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 227 Td (Use the lcm of disjoint cycle lengths, not their product unless the lengths are coprime.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 213 Td (A cycle of length k has parity \(-1\)^\(k-1\), not automatically even.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 199 Td (Quick revision) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 180 Td (Read disjoint cycle lengths to find order by lcm.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 166 Td (Count transpositions modulo 2 to determine parity.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 152 Td (Invert a product by reversing the factor order and inverting each factor.) Tj ET
+BT /F2 12 Tf 0.38 0.31 0.75 rg 56 138 Td (Practice questions) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 119 Td (1. Find the order of \(1 2 3 4\)\(5 6\). Answer: lcm\(4,2\) = 4.) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 105 Td (2. Is a 5-cycle even or odd? Answer: Even, because it is a product of 4 transpositions.) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 491 >>
+stream
+q 0.035 0.063 0.11 rg 0 720 612 72 re f Q
+q 0.45 0.40 0.86 RG 56 714 m 556 714 l S Q
+BT /F2 22 Tf 1 1 1 rg 56 757 Td (Permutation Groups) Tj ET
+BT /F1 9 Tf 0.77 0.82 0.91 rg 56 738 Td (Composition, cycle notation, element order, and parity) Tj ET
+BT /F1 10 Tf 0.12 0.16 0.24 rg 56 696 Td (3. What is the inverse of \(1 2 3\)? Answer: \(1 3 2\).) Tj ET
+q 0.83 0.86 0.90 RG 56 43 m 556 43 l S Q
+BT /F1 8 Tf 0.38 0.44 0.54 rg 56 28 Td (Finite Group Explorer  |  Study and revision  |  2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005018 00000 n 
+0000005154 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5695
+%%EOF
