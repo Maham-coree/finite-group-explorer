@@ -19,7 +19,6 @@ const quickLinks = [
   { title: "Learning modules", description: "Definitions, worked examples, and guided explanations.", href: "/learn", icon: BookOpen },
   { title: "Practice Center", description: "Work through all 45 curated exercises with hints and solutions.", href: "/practice", icon: ArrowUpRight },
   { title: "Group Explorers", description: "Experiment with cyclic, abelian, permutation, dihedral, and Cayley structures.", href: "/#explorers", icon: ArrowUpRight },
-  { title: "AI Tutor", description: "Visit the tutor page; AI responses remain subject to project configuration.", href: "/tutor", icon: ArrowUpRight },
 ];
 
 export default function ResourceCenterPage() {
@@ -188,7 +187,6 @@ export default function ResourceCenterPage() {
             const count = practiceQuestions.filter((question) => question.moduleSlug === topic.id).length;
             return module ? <Link key={topic.id} to={`/practice?module=${module.slug}`}>{topic.label} · {count} exercises</Link> : null;
           })}
-          <Link to="/tutor">Visit the AI Tutor <ArrowUpRight size={13} /></Link>
         </div>
       </div>
     </main>

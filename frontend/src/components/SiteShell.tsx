@@ -47,7 +47,6 @@ export default function SiteShell({ children }: { children: ReactNode }) {
             <NavLink to="/" end>Home</NavLink>
             <NavLink to="/learn">Learn</NavLink>
             <NavLink to="/practice">Practice</NavLink>
-            <NavLink to="/tutor">AI Tutor</NavLink>
             <details className="explore-menu">
               <summary>Explore <ChevronDown size={14} /></summary>
               <div className="explore-menu-popover">

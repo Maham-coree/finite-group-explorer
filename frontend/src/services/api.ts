@@ -38,17 +38,6 @@ export type LessonDetails = {
   sample_assignments: Array<Record<string, string>>;
 };
 
-export type TutorTopic = "group-fundamentals" | "cyclic" | "abelian" | "permutations" | "dihedral";
-export type TutorMode = "explain" | "hint" | "step-by-step" | "check" | "generate";
-export type TutorHistoryItem = { role: "user" | "tutor"; content: string };
-export type TutorStatus = {
-  enabled: boolean;
-  providerConfigured: boolean;
-  rateLimitActive: boolean;
-  rateLimitMode: "shared" | "instance" | "unavailable";
-};
-export type TutorResponse = { message: string; topic: TutorTopic; mode: TutorMode };
-
 async function request<T>(path: string, options?: RequestInit): Promise<T> {
   const response = await fetch(`${API_URL}${path}`, {
     ...options,
@@ -68,12 +57,6 @@ async function request<T>(path: string, options?: RequestInit): Promise<T> {
 }
 
 export const api = {
-  tutorStatus: () => request<TutorStatus>("/api/tutor/status"),
-  tutorChat: (topic: TutorTopic, mode: TutorMode, question: string, history: TutorHistoryItem[]) =>
-    request<TutorResponse>("/api/tutor/chat", {
-      method: "POST",
-      body: JSON.stringify({ topic, mode, question, history }),
-    }),
   cyclic: (n: number) => request<any>(`/api/cyclic?n=${n}`),
   cyclicOperation: (n: number, a: number, b: number) =>
     request<any>(`/api/cyclic/operation?n=${n}&a=${a}&b=${b}`),

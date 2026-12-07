@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from api.routes import abelian, cayley, cyclic, dihedral, permutations, real_life_problem, tutor
+from api.routes import abelian, cayley, cyclic, dihedral, permutations, real_life_problem
 
 app = FastAPI(
     title="Finite Group Explorer API",
@@ -23,7 +23,6 @@ app.include_router(permutations.router)
 app.include_router(dihedral.router)
 app.include_router(cayley.router)
 app.include_router(real_life_problem.router)
-app.include_router(tutor.router)
 
 
 @app.get("/api/health")

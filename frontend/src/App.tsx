@@ -9,7 +9,6 @@ import LandingPage from "./pages/LandingPage";
 import LearnHomePage from "./pages/LearnHomePage";
 import LearningModulePage from "./pages/LearningModulePage";
 import PracticePage from "./pages/PracticePage";
-import TutorPage from "./pages/TutorPage";
 import ResourceCenterPage from "./pages/ResourceCenterPage";
 import VideoLibraryPage from "./pages/VideoLibraryPage";
 import SiteShell from "./components/SiteShell";
@@ -481,7 +480,6 @@ export default function App() {
           <Route path="/learn" element={<LearnHomePage />} />
           <Route path="/learn/:slug" element={<LearningModulePage />} />
           <Route path="/practice" element={<PracticePage />} />
-          <Route path="/tutor" element={<TutorPage />} />
           <Route path="/resources" element={<ResourceCenterPage />} />
           <Route path="/videos" element={<VideoLibraryPage />} />
           <Route path="/cyclic" element={<CyclicPage />} />
