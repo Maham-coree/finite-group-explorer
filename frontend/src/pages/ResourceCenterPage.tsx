@@ -116,12 +116,19 @@ export default function ResourceCenterPage() {
                   <span>{resource.description}</span>
                   <span className="resource-result-open">Download PDF <Download size={13} /></span>
                 </a>
+              ) : resource.kind === "Formula sheet" ? (
+                <a className="resource-result" href={resource.href} key={`${resource.kind}-${resource.title}`}>
+                  <span className="resource-result-kind">{resource.kind} · {resourceTopics.find((topic) => topic.id === resource.topic)?.label ?? "Group theory"}</span>
+                  <strong>{resource.title}</strong>
+                  <span>{resource.description}</span>
+                  <span className="resource-result-open">Open resource <ArrowUpRight size={13} /></span>
+                </a>
               ) : (
                 <Link className="resource-result" to={resource.href} key={`${resource.kind}-${resource.title}`}>
-                <span className="resource-result-kind">{resource.kind} · {resourceTopics.find((topic) => topic.id === resource.topic)?.label ?? "Group theory"}</span>
-                <strong>{resource.title}</strong>
-                <span>{resource.description}</span>
-                <span className="resource-result-open">Open resource <ArrowUpRight size={13} /></span>
+                  <span className="resource-result-kind">{resource.kind} · {resourceTopics.find((topic) => topic.id === resource.topic)?.label ?? "Group theory"}</span>
+                  <strong>{resource.title}</strong>
+                  <span>{resource.description}</span>
+                  <span className="resource-result-open">Open resource <ArrowUpRight size={13} /></span>
                 </Link>
               )
             ))}
